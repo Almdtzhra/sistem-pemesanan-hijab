@@ -78,4 +78,3 @@ func TestBayarTransaksi(t *testing.T) {
         t.Errorf("Status transaksi seharusnya Lunas")
     }
 }
-s

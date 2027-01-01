@@ -18,6 +18,31 @@ func main() {
     sistem.TambahProduk(produk2)
     sistem.TambahProduk(produk3)
 
+
+    // Membuat varian hijab instan
+    hijabInstan := hijab.HijabInstan{
+        Produk: hijab.BuatProduk(4, "Hijab Instan", "Hitam", "All Size", 45000, 12),
+        ModelInstan: "Bergo",
+        Bahan: "Jersey",
+    }
+
+    // Membuat varian hijab segi empat
+    hijabSegiEmpat := hijab.HijabSegiEmpat{
+        Produk: hijab.BuatProduk(5, "Hijab Segi Empat Premium", "Cream", "All Size", 30000, 18),
+        JenisBahan: "Voal",
+        Motif: "Polos",
+    }
+
+    fmt.Println("\nVARIAN HIJAB")
+    fmt.Println("Nama:", hijabInstan.Nama)
+    fmt.Println("Model:", hijabInstan.ModelInstan)
+    fmt.Println("Bahan:", hijabInstan.Bahan)
+
+    fmt.Println("Nama:", hijabSegiEmpat.Produk.Nama)
+    fmt.Println("Jenis Bahan:", hijabSegiEmpat.JenisBahan)
+    fmt.Println("Motif:", hijabSegiEmpat.Motif)
+
+
     // Menambahkan pelanggan
     pelanggan := hijab.BuatPelanggan(1, "Zahra", "Bekasi", "08123456789")
     sistem.TambahPelanggan(pelanggan)
