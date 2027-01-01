@@ -137,4 +137,6 @@ Dengan demikian, embedding memungkinkan akses field dari struct utama secara lan
 
 ---
 
+
 *Dibuat sebagai proyek pembelajaran Pemrograman Berorientasi Objek menggunakan bahasa Go (Golang).* 
+
